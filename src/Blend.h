@@ -265,7 +265,7 @@ static BLEND_INLINE void BlendRow2_AVX2(
 		} while (--w128);
 	}
 
-	w32 &= 31;
+	w32 &= 3;
 	if (w32) {
 		do {
 			__m256i a, b;
@@ -326,7 +326,7 @@ static BLEND_INLINE void BlendRow3_AVX2(
 		} while (--w128);
 	}
 
-	w32 &= 31;
+	w32 &= 3;
 	if (w32) {
 		do {
 			__m256i a, b, c;
